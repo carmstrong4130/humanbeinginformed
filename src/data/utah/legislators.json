@@ -18,24 +18,6 @@
     "imageUrl": "/legislators/PETERM.jpg"
   },
   {
-    "id": "THOMJA",
-    "name": "Jason E. Thompson",
-    "chamber": "house",
-    "party": "R",
-    "district": "3",
-    "bioUrl": "https://house.utleg.gov/rep/THOMJA/",
-    "imageUrl": "/legislators/THOMJA.jpg"
-  },
-  {
-    "id": "AUXIET",
-    "name": "Tiara Auxier",
-    "chamber": "house",
-    "party": "R",
-    "district": "4",
-    "bioUrl": "https://house.utleg.gov/rep/AUXIET/",
-    "imageUrl": "/legislators/AUXIET.jpg"
-  },
-  {
     "id": "SNIDEC",
     "name": "Casey Snider",
     "chamber": "house",
@@ -63,33 +45,6 @@
     "imageUrl": "/legislators/WILCORD.jpg"
   },
   {
-    "id": "KYLEJB",
-    "name": "Jason B. Kyle",
-    "chamber": "house",
-    "party": "R",
-    "district": "8",
-    "bioUrl": "https://house.utleg.gov/rep/KYLEJB/",
-    "imageUrl": "/legislators/KYLEJB.jpg"
-  },
-  {
-    "id": "SAWYEJ",
-    "name": "Jake Sawyer",
-    "chamber": "house",
-    "party": "R",
-    "district": "9",
-    "bioUrl": "https://house.utleg.gov/rep/SAWYEJ/",
-    "imageUrl": "/legislators/SAWYEJ.jpg"
-  },
-  {
-    "id": "KOFORJ",
-    "name": "Jill Koford",
-    "chamber": "house",
-    "party": "R",
-    "district": "10",
-    "bioUrl": "https://house.utleg.gov/rep/KOFORJ/",
-    "imageUrl": "/legislators/KOFORJ.jpg"
-  },
-  {
     "id": "HALLK",
     "name": "Katy Hall",
     "chamber": "house",
@@ -108,24 +63,6 @@
     "imageUrl": "/legislators/SCHULM.jpg"
   },
   {
-    "id": "PETERK",
-    "name": "Karen M. Peterson",
-    "chamber": "house",
-    "party": "R",
-    "district": "13",
-    "bioUrl": "https://house.utleg.gov/rep/PETERK/",
-    "imageUrl": "/legislators/PETERK.jpg"
-  },
-  {
-    "id": "LISONK",
-    "name": "Karianne Lisonbee",
-    "chamber": "house",
-    "party": "R",
-    "district": "14",
-    "bioUrl": "https://house.utleg.gov/rep/LISONK/",
-    "imageUrl": "/legislators/LISONK.jpg"
-  },
-  {
     "id": "DEFAYA",
     "name": "Ariel Defay",
     "chamber": "house",
@@ -133,15 +70,6 @@
     "district": "15",
     "bioUrl": "https://house.utleg.gov/rep/DEFAYA/",
     "imageUrl": "/legislators/DEFAYA.jpg"
-  },
-  {
-    "id": "BARLOSE",
-    "name": "Stewart E. Barlow",
-    "chamber": "house",
-    "party": "R",
-    "district": "17",
-    "bioUrl": "https://house.utleg.gov/rep/BARLOSE/",
-    "imageUrl": "/legislators/BARLOSE.jpg"
   },
   {
     "id": "CUTLEP",
@@ -160,24 +88,6 @@
     "district": "19",
     "bioUrl": "https://house.utleg.gov/rep/WARDR/",
     "imageUrl": "/legislators/WARDR.jpg"
-  },
-  {
-    "id": "BALLAMG",
-    "name": "Melissa G. Ballard",
-    "chamber": "house",
-    "party": "R",
-    "district": "20",
-    "bioUrl": "https://house.utleg.gov/rep/BALLAMG/",
-    "imageUrl": "/legislators/BALLAMG.jpg"
-  },
-  {
-    "id": "HOLLIS",
-    "name": "Sandra Hollins",
-    "chamber": "house",
-    "party": "D",
-    "district": "21",
-    "bioUrl": "https://house.utleg.gov/rep/HOLLIS/",
-    "imageUrl": "/legislators/HOLLIS.jpg"
   },
   {
     "id": "DAILEJ",
@@ -216,24 +126,6 @@
     "imageUrl": "/legislators/ROMERAY.jpg"
   },
   {
-    "id": "MACPHM",
-    "name": "Matt MacPherson",
-    "chamber": "house",
-    "party": "R",
-    "district": "26",
-    "bioUrl": "https://house.utleg.gov/rep/MACPHM/",
-    "imageUrl": "/legislators/MACPHM.jpg"
-  },
-  {
-    "id": "LOUBEA",
-    "name": "Anthony E. Loubet",
-    "chamber": "house",
-    "party": "R",
-    "district": "27",
-    "bioUrl": "https://house.utleg.gov/rep/LOUBEA/",
-    "imageUrl": "/legislators/LOUBEA.jpg"
-  },
-  {
     "id": "PECKNI",
     "name": "Nicholeen P. Peck",
     "chamber": "house",
@@ -241,15 +133,6 @@
     "district": "28",
     "bioUrl": "https://house.utleg.gov/rep/PECKNI/",
     "imageUrl": "/legislators/PECKNI.jpg"
-  },
-  {
-    "id": "BOLINB",
-    "name": "Bridger Bolinder",
-    "chamber": "house",
-    "party": "R",
-    "district": "29",
-    "bioUrl": "https://house.utleg.gov/rep/BOLINB/",
-    "imageUrl": "/legislators/BOLINB.jpg"
   },
   {
     "id": "FITISJ",
@@ -288,15 +171,6 @@
     "imageUrl": "/legislators/OWENSDO.jpg"
   },
   {
-    "id": "MOSSCS",
-    "name": "Carol S. Moss",
-    "chamber": "house",
-    "party": "D",
-    "district": "34",
-    "bioUrl": "https://house.utleg.gov/rep/MOSSCS/",
-    "imageUrl": "/legislators/MOSSCS.jpg"
-  },
-  {
     "id": "DOMINR",
     "name": "Rosalba Dominguez",
     "chamber": "house",
@@ -306,15 +180,6 @@
     "imageUrl": "/legislators/DOMINR.jpg"
   },
   {
-    "id": "DUNNIJA",
-    "name": "James A. Dunnigan",
-    "chamber": "house",
-    "party": "R",
-    "district": "36",
-    "bioUrl": "https://house.utleg.gov/rep/DUNNIJA/",
-    "imageUrl": "/legislators/DUNNIJA.jpg"
-  },
-  {
     "id": "MATTHA",
     "name": "Ashlee Matthews",
     "chamber": "house",
@@ -322,24 +187,6 @@
     "district": "37",
     "bioUrl": "https://house.utleg.gov/rep/MATTHA/",
     "imageUrl": "/legislators/MATTHA.jpg"
-  },
-  {
-    "id": "ACTONCK",
-    "name": "Cheryl K. Acton",
-    "chamber": "house",
-    "party": "R",
-    "district": "38",
-    "bioUrl": "https://house.utleg.gov/rep/ACTONCK/",
-    "imageUrl": "/legislators/ACTONCK.jpg"
-  },
-  {
-    "id": "IVORYK",
-    "name": "Ken Ivory",
-    "chamber": "house",
-    "party": "R",
-    "district": "39",
-    "bioUrl": "https://house.utleg.gov/rep/IVORYK/",
-    "imageUrl": "/legislators/IVORYK.jpg"
   },
   {
     "id": "STODDA",
@@ -358,33 +205,6 @@
     "district": "41",
     "bioUrl": "https://house.utleg.gov/rep/ARTHUJ/",
     "imageUrl": "/legislators/ARTHUJ.jpg"
-  },
-  {
-    "id": "OKERLC",
-    "name": "Clinton Okerlund",
-    "chamber": "house",
-    "party": "R",
-    "district": "42",
-    "bioUrl": "https://house.utleg.gov/rep/OKERLC/",
-    "imageUrl": "/legislators/OKERLC.jpg"
-  },
-  {
-    "id": "ELIASS",
-    "name": "Steve Eliason",
-    "chamber": "house",
-    "party": "R",
-    "district": "43",
-    "bioUrl": "https://house.utleg.gov/rep/ELIASS/",
-    "imageUrl": "/legislators/ELIASS.jpg"
-  },
-  {
-    "id": "TEUSCJ",
-    "name": "Jordan D. Teuscher",
-    "chamber": "house",
-    "party": "R",
-    "district": "44",
-    "bioUrl": "https://house.utleg.gov/rep/TEUSCJ/",
-    "imageUrl": "/legislators/TEUSCJ.jpg"
   },
   {
     "id": "MILLET",
@@ -513,15 +333,6 @@
     "imageUrl": "/legislators/SHALLD.jpg"
   },
   {
-    "id": "KOHLEM",
-    "name": "Mike L. Kohler",
-    "chamber": "house",
-    "party": "R",
-    "district": "59",
-    "bioUrl": "https://house.utleg.gov/rep/KOHLEM/",
-    "imageUrl": "/legislators/KOHLEM.jpg"
-  },
-  {
     "id": "PACEG",
     "name": "Grant Pace",
     "chamber": "house",
@@ -538,15 +349,6 @@
     "district": "61",
     "bioUrl": "https://house.utleg.gov/rep/SHEPHL/",
     "imageUrl": "/legislators/SHEPHL.jpg"
-  },
-  {
-    "id": "THURSNK",
-    "name": "Norman K Thurston",
-    "chamber": "house",
-    "party": "R",
-    "district": "62",
-    "bioUrl": "https://house.utleg.gov/rep/THURSNK/",
-    "imageUrl": "/legislators/THURSNK.jpg"
   },
   {
     "id": "WHYTESL",
@@ -583,15 +385,6 @@
     "district": "66",
     "bioUrl": "https://house.utleg.gov/rep/SHELLT/",
     "imageUrl": "/legislators/SHELLT.jpg"
-  },
-  {
-    "id": "WATKICF",
-    "name": "Christine F. Watkins",
-    "chamber": "house",
-    "party": "R",
-    "district": "67",
-    "bioUrl": "https://house.utleg.gov/rep/WATKICF/",
-    "imageUrl": "/legislators/WATKICF.jpg"
   },
   {
     "id": "CHEWSH",
@@ -702,33 +495,6 @@
     "imageUrl": "/legislators/MUSSECR.jpg"
   },
   {
-    "id": "MILLNA",
-    "name": "Ann Millner",
-    "chamber": "senate",
-    "party": "R",
-    "district": "5",
-    "bioUrl": "https://senate.utah.gov/sen/MILLNA/",
-    "imageUrl": "/legislators/MILLNA.jpg"
-  },
-  {
-    "id": "STEVEJW",
-    "name": "Jerry W Stevenson",
-    "chamber": "senate",
-    "party": "R",
-    "district": "6",
-    "bioUrl": "https://senate.utah.gov/sen/STEVEJW/",
-    "imageUrl": "/legislators/STEVEJW.jpg"
-  },
-  {
-    "id": "ADAMSJS",
-    "name": "J. Stuart Adams",
-    "chamber": "senate",
-    "party": "R",
-    "district": "7",
-    "bioUrl": "https://senate.utah.gov/sen/ADAMSJS/",
-    "imageUrl": "/legislators/ADAMSJS.jpg"
-  },
-  {
     "id": "WEILET",
     "name": "Todd Weiler",
     "chamber": "senate",
@@ -756,15 +522,6 @@
     "imageUrl": "/legislators/ESCAML.jpg"
   },
   {
-    "id": "BUSSEM",
-    "name": "Emily Buss",
-    "chamber": "senate",
-    "party": "F",
-    "district": "11",
-    "bioUrl": "https://senate.utah.gov/sen/BUSSEM/",
-    "imageUrl": "/legislators/BUSSEM.jpg"
-  },
-  {
     "id": "KWANK",
     "name": "Karen Kwan",
     "chamber": "senate",
@@ -772,15 +529,6 @@
     "district": "12",
     "bioUrl": "https://senate.utah.gov/sen/KWANK/",
     "imageUrl": "/legislators/KWANK.jpg"
-  },
-  {
-    "id": "BLOUIN",
-    "name": "Nate Blouin",
-    "chamber": "senate",
-    "party": "D",
-    "district": "13",
-    "bioUrl": "https://senate.utah.gov/sen/BLOUIN/",
-    "imageUrl": "/legislators/BLOUIN.jpg"
   },
   {
     "id": "PITCHS",
@@ -817,24 +565,6 @@
     "district": "17",
     "bioUrl": "https://senate.utah.gov/sen/FILLML/",
     "imageUrl": "/legislators/FILLML.jpg"
-  },
-  {
-    "id": "MCCAYD",
-    "name": "Daniel McCay",
-    "chamber": "senate",
-    "party": "R",
-    "district": "18",
-    "bioUrl": "https://senate.utah.gov/sen/MCCAYD/",
-    "imageUrl": "/legislators/MCCAYD.jpg"
-  },
-  {
-    "id": "CULLIKA",
-    "name": "Kirk A. Cullimore",
-    "chamber": "senate",
-    "party": "R",
-    "district": "19",
-    "bioUrl": "https://senate.utah.gov/sen/CULLIKA/",
-    "imageUrl": "/legislators/CULLIKA.jpg"
   },
   {
     "id": "WINTER",
