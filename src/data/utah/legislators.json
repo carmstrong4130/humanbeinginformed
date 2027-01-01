@@ -18,6 +18,24 @@
     "imageUrl": "/legislators/PETERM.jpg"
   },
   {
+    "id": "BELMOP",
+    "name": "Patrick Belmont",
+    "chamber": "house",
+    "party": "U",
+    "district": "3",
+    "bioUrl": "https://house.utleg.gov/rep/BELMOP/",
+    "imageUrl": null
+  },
+  {
+    "id": "WOOLSZ",
+    "name": "Zane Woolstenhulme",
+    "chamber": "house",
+    "party": "D",
+    "district": "4",
+    "bioUrl": "https://house.utleg.gov/rep/WOOLSZ/",
+    "imageUrl": null
+  },
+  {
     "id": "SNIDEC",
     "name": "Casey Snider",
     "chamber": "house",
@@ -45,6 +63,33 @@
     "imageUrl": "/legislators/WILCORD.jpg"
   },
   {
+    "id": "JAMESK",
+    "name": "Kim James",
+    "chamber": "house",
+    "party": "D",
+    "district": "8",
+    "bioUrl": "https://house.utleg.gov/rep/JAMESK/",
+    "imageUrl": null
+  },
+  {
+    "id": "CHOBEA",
+    "name": "Angela Choberka",
+    "chamber": "house",
+    "party": "D",
+    "district": "9",
+    "bioUrl": "https://house.utleg.gov/rep/CHOBEA/",
+    "imageUrl": null
+  },
+  {
+    "id": "LESSER",
+    "name": "Rosemary T. Lesser",
+    "chamber": "house",
+    "party": "D",
+    "district": "10",
+    "bioUrl": "https://house.utleg.gov/rep/LESSER/",
+    "imageUrl": "/legislators/LESSER.jpg"
+  },
+  {
     "id": "HALLK",
     "name": "Katy Hall",
     "chamber": "house",
@@ -63,6 +108,24 @@
     "imageUrl": "/legislators/SCHULM.jpg"
   },
   {
+    "id": "CRAYTE",
+    "name": "Erik Craythorne",
+    "chamber": "house",
+    "party": "R",
+    "district": "13",
+    "bioUrl": "https://house.utleg.gov/rep/CRAYTE/",
+    "imageUrl": null
+  },
+  {
+    "id": "TAYLORJ",
+    "name": "John Taylor",
+    "chamber": "house",
+    "party": "R",
+    "district": "14",
+    "bioUrl": "https://house.utleg.gov/rep/TAYLORJ/",
+    "imageUrl": null
+  },
+  {
     "id": "DEFAYA",
     "name": "Ariel Defay",
     "chamber": "house",
@@ -70,6 +133,24 @@
     "district": "15",
     "bioUrl": "https://house.utleg.gov/rep/DEFAYA/",
     "imageUrl": "/legislators/DEFAYA.jpg"
+  },
+  {
+    "id": "STEVEB",
+    "name": "Bob J. Stevenson",
+    "chamber": "house",
+    "party": "R",
+    "district": "16",
+    "bioUrl": "https://house.utleg.gov/rep/STEVEB/",
+    "imageUrl": null
+  },
+  {
+    "id": "BITNEL",
+    "name": "Lilian R. Bitner",
+    "chamber": "house",
+    "party": "R",
+    "district": "17",
+    "bioUrl": "https://house.utleg.gov/rep/BITNEL/",
+    "imageUrl": null
   },
   {
     "id": "CUTLEP",
@@ -88,6 +169,24 @@
     "district": "19",
     "bioUrl": "https://house.utleg.gov/rep/WARDR/",
     "imageUrl": "/legislators/WARDR.jpg"
+  },
+  {
+    "id": "GRAVEP",
+    "name": "Phil Graves",
+    "chamber": "house",
+    "party": "D",
+    "district": "20",
+    "bioUrl": "https://house.utleg.gov/rep/GRAVEP/",
+    "imageUrl": null
+  },
+  {
+    "id": "OTTERS",
+    "name": "Stephen Otterstrom",
+    "chamber": "house",
+    "party": "D",
+    "district": "21",
+    "bioUrl": "https://house.utleg.gov/rep/OTTERS/",
+    "imageUrl": null
   },
   {
     "id": "DAILEJ",
@@ -126,6 +225,24 @@
     "imageUrl": "/legislators/ROMERAY.jpg"
   },
   {
+    "id": "FINCHM",
+    "name": "Michael E. Finch",
+    "chamber": "house",
+    "party": "D",
+    "district": "26",
+    "bioUrl": "https://house.utleg.gov/rep/FINCHM/",
+    "imageUrl": null
+  },
+  {
+    "id": "OATESL",
+    "name": "Liz Oates",
+    "chamber": "house",
+    "party": "D",
+    "district": "27",
+    "bioUrl": "https://house.utleg.gov/rep/OATESL/",
+    "imageUrl": null
+  },
+  {
     "id": "PECKNI",
     "name": "Nicholeen P. Peck",
     "chamber": "house",
@@ -133,6 +250,15 @@
     "district": "28",
     "bioUrl": "https://house.utleg.gov/rep/PECKNI/",
     "imageUrl": "/legislators/PECKNI.jpg"
+  },
+  {
+    "id": "BIRCHS",
+    "name": "Sheldon Birch",
+    "chamber": "house",
+    "party": "R",
+    "district": "29",
+    "bioUrl": "https://house.utleg.gov/rep/BIRCHS/",
+    "imageUrl": null
   },
   {
     "id": "FITISJ",
@@ -171,6 +297,15 @@
     "imageUrl": "/legislators/OWENSDO.jpg"
   },
   {
+    "id": "JACKSOJ",
+    "name": "Julie Jackson",
+    "chamber": "house",
+    "party": "D",
+    "district": "34",
+    "bioUrl": "https://house.utleg.gov/rep/JACKSOJ/",
+    "imageUrl": null
+  },
+  {
     "id": "DOMINR",
     "name": "Rosalba Dominguez",
     "chamber": "house",
@@ -180,6 +315,15 @@
     "imageUrl": "/legislators/DOMINR.jpg"
   },
   {
+    "id": "TOWNSB",
+    "name": "Blake Townsend",
+    "chamber": "house",
+    "party": "D",
+    "district": "36",
+    "bioUrl": "https://house.utleg.gov/rep/TOWNSB/",
+    "imageUrl": null
+  },
+  {
     "id": "MATTHA",
     "name": "Ashlee Matthews",
     "chamber": "house",
@@ -187,6 +331,24 @@
     "district": "37",
     "bioUrl": "https://house.utleg.gov/rep/MATTHA/",
     "imageUrl": "/legislators/MATTHA.jpg"
+  },
+  {
+    "id": "SOTELS",
+    "name": "Sergio Sotelo",
+    "chamber": "house",
+    "party": "U",
+    "district": "38",
+    "bioUrl": "https://house.utleg.gov/rep/SOTELS/",
+    "imageUrl": null
+  },
+  {
+    "id": "HOWELD",
+    "name": "Drew Howells",
+    "chamber": "house",
+    "party": "D",
+    "district": "39",
+    "bioUrl": "https://house.utleg.gov/rep/HOWELD/",
+    "imageUrl": null
   },
   {
     "id": "STODDA",
@@ -205,6 +367,33 @@
     "district": "41",
     "bioUrl": "https://house.utleg.gov/rep/ARTHUJ/",
     "imageUrl": "/legislators/ARTHUJ.jpg"
+  },
+  {
+    "id": "WILLII",
+    "name": "Iva MacCaleb Williams",
+    "chamber": "house",
+    "party": "D",
+    "district": "42",
+    "bioUrl": "https://house.utleg.gov/rep/WILLII/",
+    "imageUrl": null
+  },
+  {
+    "id": "MATAGO",
+    "name": "Ofa Matagi",
+    "chamber": "house",
+    "party": "D",
+    "district": "43",
+    "bioUrl": "https://house.utleg.gov/rep/MATAGO/",
+    "imageUrl": null
+  },
+  {
+    "id": "BIRTCJ",
+    "name": "Jess Birtcher",
+    "chamber": "house",
+    "party": "D",
+    "district": "44",
+    "bioUrl": "https://house.utleg.gov/rep/BIRTCJ/",
+    "imageUrl": null
   },
   {
     "id": "MILLET",
@@ -234,13 +423,13 @@
     "imageUrl": "/legislators/STRONMA.jpg"
   },
   {
-    "id": "FIEFID",
-    "name": "Doug Fiefia",
+    "id": "HUNSAJ",
+    "name": "Jake Hunsaker",
     "chamber": "house",
     "party": "R",
     "district": "48",
-    "bioUrl": "https://house.utleg.gov/rep/FIEFID/",
-    "imageUrl": "/legislators/FIEFID.jpg"
+    "bioUrl": "https://house.utleg.gov/rep/HUNSAJ/",
+    "imageUrl": null
   },
   {
     "id": "PIERUC",
@@ -333,6 +522,15 @@
     "imageUrl": "/legislators/SHALLD.jpg"
   },
   {
+    "id": "JOHNSOC",
+    "name": "Celeste T. Johnson",
+    "chamber": "house",
+    "party": "D",
+    "district": "59",
+    "bioUrl": "https://house.utleg.gov/rep/JOHNSOC/",
+    "imageUrl": null
+  },
+  {
     "id": "PACEG",
     "name": "Grant Pace",
     "chamber": "house",
@@ -349,6 +547,15 @@
     "district": "61",
     "bioUrl": "https://house.utleg.gov/rep/SHEPHL/",
     "imageUrl": "/legislators/SHEPHL.jpg"
+  },
+  {
+    "id": "CHAPPD",
+    "name": "David Russell Chappell",
+    "chamber": "house",
+    "party": "D",
+    "district": "62",
+    "bioUrl": "https://house.utleg.gov/rep/CHAPPD/",
+    "imageUrl": null
   },
   {
     "id": "WHYTESL",
@@ -385,6 +592,15 @@
     "district": "66",
     "bioUrl": "https://house.utleg.gov/rep/SHELLT/",
     "imageUrl": "/legislators/SHELLT.jpg"
+  },
+  {
+    "id": "BIRDJR",
+    "name": "JR Bird",
+    "chamber": "house",
+    "party": "R",
+    "district": "67",
+    "bioUrl": "https://house.utleg.gov/rep/BIRDJR/",
+    "imageUrl": null
   },
   {
     "id": "CHEWSH",
@@ -495,6 +711,33 @@
     "imageUrl": "/legislators/MUSSECR.jpg"
   },
   {
+    "id": "HERNAC",
+    "name": "CJ Hernandez",
+    "chamber": "senate",
+    "party": "D",
+    "district": "5",
+    "bioUrl": "https://senate.utah.gov/sen/HERNAC/",
+    "imageUrl": "/legislators/HERNAC.jpg"
+  },
+  {
+    "id": "TRANTA",
+    "name": "Tamara Tran",
+    "chamber": "senate",
+    "party": "R",
+    "district": "6",
+    "bioUrl": "https://senate.utah.gov/sen/TRANTA/",
+    "imageUrl": null
+  },
+  {
+    "id": "HOLLST",
+    "name": "Stephanie Hollist",
+    "chamber": "senate",
+    "party": "R",
+    "district": "7",
+    "bioUrl": "https://senate.utah.gov/sen/HOLLST/",
+    "imageUrl": null
+  },
+  {
     "id": "WEILET",
     "name": "Todd Weiler",
     "chamber": "senate",
@@ -522,6 +765,15 @@
     "imageUrl": "/legislators/ESCAML.jpg"
   },
   {
+    "id": "BENSBR",
+    "name": "Brooks Benson",
+    "chamber": "senate",
+    "party": "R",
+    "district": "11",
+    "bioUrl": "https://senate.utah.gov/sen/BENSBR/",
+    "imageUrl": "/legislators/BENSBR.jpg"
+  },
+  {
     "id": "KWANK",
     "name": "Karen Kwan",
     "chamber": "senate",
@@ -529,6 +781,15 @@
     "district": "12",
     "bioUrl": "https://senate.utah.gov/sen/KWANK/",
     "imageUrl": "/legislators/KWANK.jpg"
+  },
+  {
+    "id": "CATTES",
+    "name": "Silvia Catten",
+    "chamber": "senate",
+    "party": "D",
+    "district": "13",
+    "bioUrl": "https://senate.utah.gov/sen/CATTES/",
+    "imageUrl": null
   },
   {
     "id": "PITCHS",
@@ -565,6 +826,24 @@
     "district": "17",
     "bioUrl": "https://senate.utah.gov/sen/FILLML/",
     "imageUrl": "/legislators/FILLML.jpg"
+  },
+  {
+    "id": "FIEFID",
+    "name": "Doug Fiefia",
+    "chamber": "senate",
+    "party": "R",
+    "district": "18",
+    "bioUrl": "https://senate.utah.gov/sen/FIEFID/",
+    "imageUrl": "/legislators/FIEFID.jpg"
+  },
+  {
+    "id": "ANDERS",
+    "name": "Shana F. Anderson",
+    "chamber": "senate",
+    "party": "D",
+    "district": "19",
+    "bioUrl": "https://senate.utah.gov/sen/ANDERS/",
+    "imageUrl": "/legislators/ANDERS.jpg"
   },
   {
     "id": "WINTER",
